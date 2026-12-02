@@ -6,8 +6,8 @@ buttons:
     href: "url:/packages/{technology.slug}"
     style: primary
     icon: arrow-right
-  - label: Packagist
-    href: "{package.packagistUrl}"
+  - label: "{package.registry}"
+    href: "{package.registryUrl}"
     style: ghost
     external: true
 ---

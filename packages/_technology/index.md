@@ -14,8 +14,8 @@ breadcrumbs:
 
 seo:
   title: "{technology.name} Packages | Pharaonic"
-  description: "Free, open-source {technology.name} packages by Pharaonic: {packageNames}. Documented, {stats.licenses}-licensed, and installed with one Composer command."
-  keywords: "{technology.name} packages, Composer libraries, Pharaonic"
+  description: "Free, open-source {technology.name} packages by Pharaonic: {packageNames}. Documented, {stats.licenses}-licensed, and installed with one command."
+  keywords: "{technology.name} packages, {technology.name} libraries, Pharaonic"
   author: Pharaonic
   images:
     - url:/assets/og-image.jpg

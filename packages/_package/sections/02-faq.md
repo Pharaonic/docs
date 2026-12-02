@@ -12,7 +12,7 @@ subtitle: "Quick answers about installing and using {package.name}."
 
 ## How do I install {package.name}?
 
-Run `composer require {package.composer}` in your project's root directory.
+Run `{package.install}` in your project's root directory.
 
 ## What does {package.name} require?
 

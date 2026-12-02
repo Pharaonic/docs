@@ -1,7 +1,7 @@
 ---
 action:
-  label: View on Packagist
-  href: "{package.packagistUrl}"
+  label: "View on {package.registry}"
+  href: "{package.registryUrl}"
 
 views: components.packages
 
@@ -24,7 +24,7 @@ seo:
   description:
     - "{card.description} Free, open-source {technology.name} package by Pharaonic."
     - "{card.description}"
-  keywords: "{package.name}, {technology.name} package, {package.composer}, Pharaonic"
+  keywords: "{package.name}, {technology.name} package, {package.registryName}, Pharaonic"
   author: Pharaonic
   images:
     - "{package.cover}"
@@ -40,7 +40,7 @@ schema:
   description: "{card.description}"
   image: "{package.cover}"
   codeRepository: "{package.githubUrl}"
-  programmingLanguage: PHP
+  programmingLanguage: "{package.language}"
   runtimePlatform: "{technology.name}"
   version: "{package.version}"
   datePublished: "{package.publishedAt}"
@@ -49,7 +49,7 @@ schema:
   isAccessibleForFree: true
   sameAs:
     - "{package.githubUrl}"
-    - "{package.packagistUrl}"
+    - "{package.registryUrl}"
   author:
     "@id": url:/#organization
   publisher:
