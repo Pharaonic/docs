@@ -16,7 +16,7 @@ Yes. Every package is open source under {stats.licenseText}, so you can use it i
 
 ## How do I install a Pharaonic {technology.name} package?
 
-Each package installs with a single Composer command, `composer require pharaonic/<package>`. The exact command, requirements, and documentation are on each package's page.
+Each package installs with a single command, shown on its card and its page along with its requirements and documentation.
 
 ## How do I get help with a {technology.name} package?
 

@@ -25,6 +25,7 @@ labels:
   viewOnGithub: View on GitHub
   quickActions: Quick Actions
   packagist: View on Packagist
+  crates: View on crates.io
   star: Star on GitHub
   issue: Report Issue
   changelog: Changelog
@@ -54,7 +55,7 @@ seo:
   description:
     - "{package.fullName} {versionLabel} documentation: {card.description}"
     - "{card.description}"
-  keywords: "{package.fullName} documentation, {package.composer}, {technology.name} package docs, Pharaonic"
+  keywords: "{package.fullName} documentation, {package.registryName}, {technology.name} package docs, Pharaonic"
   author: Pharaonic
   images:
     - "{package.cover}"

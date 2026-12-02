@@ -8,6 +8,8 @@ icons:
   laravel: code
   livewire: bolt
   php: terminal
+  rust: rust
+  laravel-rust: rust
 labels:
   count: "{count} packages"
 ---

@@ -14,4 +14,4 @@ labels:
   packagist: "{name} on Packagist"
 ---
 
-Each card shows the exact Composer command.
+Each card shows the exact install command.
